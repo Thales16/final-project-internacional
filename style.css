@@ -1,0 +1,403 @@
+/*
+ * 28. CSS Syntax & Formatting & 29. CSS Comments
+ * This comment block explains the purpose of global styles.
+ */
+
+/* Global Styles and Reset */
+* {
+  /* 19. CSS Box Model: Configures the box model for all boxes. */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f4f4;
+}
+
+/* 16. CSS Type Selectors: Type selectors for elements. */
+h1,
+h2 {
+  color: #da0606;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #555;
+}
+
+/* Navigation and Header Styles */
+header {
+  background-color: #da0606;
+  padding: 10px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* 24. Flexbox Container: Uses flexbox for navigation. */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  /* 13. Block Elements: The image is a block element. */
+  display: block;
+}
+
+.nav-links ul {
+  display: flex;
+  /* 25. Flex Items: Configurations for flex items. */
+  gap: 20px;
+}
+
+
+/* 21. Pseudo-Classes & Links: Styles different link states. */
+.nav-link:link,
+.nav-link:visited {
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  display: inline
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link:active {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.nav-link.active {
+  background-color: white;
+  color: #da0606;
+}
+
+/* Hero Section Styles */
+.hero-section,
+.hero-section-stadium {
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section h1,
+.hero-section-stadium h1 {
+  font-size: 3.5em;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.hero-section p,
+.hero-section-stadium p {
+  font-size: 1.2em;
+  color: white;
+  max-width: 600px;
+}
+
+.main-content {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* News Section Styles */
+.featured-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+.news-item {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.news-item:hover {
+  transform: translateY(-5px);
+}
+
+.news-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.news-item h3 {
+  padding: 15px 15px 0;
+  color: #da0606;
+  font-size: 1.2em;
+}
+
+.news-item p {
+  padding: 0 15px;
+  flex-grow: 1;
+}
+
+.news-item a {
+  padding: 15px;
+  font-weight: bold;
+}
+
+/* 26. CSS Grid: Grid layout for stadium info. */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.grid-item {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+}
+
+.grid-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.grid-item h3 {
+  padding: 15px 15px 0;
+  color: #da0606;
+}
+
+.grid-item p {
+  padding: 0 15px 15px;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #da0606;
+  color: white;
+  padding: 20px 60px;
+  text-align: center;
+}
+
+footer ul li {
+  /* 15. Inline-Block Elements: Makes list items inline with block properties. */
+  display: inline-block;
+  margin: 0 15px;
+}
+
+footer ul a {
+  color: white;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #da0606;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  z-index: 999;
+  font-size: 0.9em;
+}
+
+/* Soccer Team Page Styles */
+.section-description {
+  text-align: center;
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.player-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 150px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.player-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.player-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.player-card h3 {
+  padding: 10px 5px 0;
+  margin: 0;
+  color: #da0606;
+}
+
+.player-card p {
+  padding-bottom: 10px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* Stadium Page Styles */
+.hero-section-stadium {
+  background-image: url('imagens/tumbgallery.png');
+}
+
+/* 22. Floats & 23. Clear Property: Demonstration Section */
+.history-section {
+  margin-bottom: 40px;
+  /* 27. Overflow Property: Hides overflowing content and contains floats. */
+  overflow: hidden;
+}
+
+.floated-image {
+  float: left;
+  margin: 0 20px 10px 0;
+  width: 300px;
+  border-radius: 8px;
+}
+
+/* 23. Clear Property: Ensures the next element is not affected by the float. */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.stadium-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.gallery-container {
+  /* 26. Grid: Gallery layout with Grid */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  flex: 2;
+}
+
+.gallery-item {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  border: 2px solid #da0606;
+}
+
+.stadium-text {
+  flex: 1;
+}
+
+/* Contact Page Styles (Forms and Grid) */
+.contact-form-grid {
+  display: grid;
+  /* 26. Grid: Creates a grid for form fields. */
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+  /* Makes this element span across all columns. */
+}
+
+.contact-form-grid label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.contact-form-grid input,
+.contact-form-grid textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.contact-form-grid textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  grid-column: 1 / -1;
+  /* Centers the button */
+  width: 50%;
+  justify-self: center;
+  background-color: #da0606;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #b00505;
+}
